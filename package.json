@@ -1,0 +1,12 @@
+{
+  "name": "shopping-cart-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive shopping cart with React frontend and Express backend powered by DummyJSON",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "server:start": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build"
+  }
+}
